@@ -1,0 +1,29 @@
+
+php code
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>PHP Contact Form</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+<h2>Contact Form</h2>
+
+<form action="submit.php" method="post">
+    <label>Name:</label><br>
+    <input type="text" name="name" required><br><br>
+
+    <label>Email:</label><br>
+    <input type="email" name="email" required><br><br>
+
+    <label>Message:</label><br>
+    <textarea name="message" required></textarea><br><br>
+
+    <button type="submit">Submit</button>
+</form>
+
+</body>
+</html>
